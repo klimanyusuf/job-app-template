@@ -1,0 +1,83 @@
+{
+  "name": "Alex Example",
+  "headline": "Head of Engineering | Engineering Manager | Senior Software Engineer",
+  "contact": [
+    "Remote (Nigeria)",
+    "alex@example.com",
+    "+234 800 000 0000",
+    "linkedin.com/in/your-profile"
+  ],
+  "summary": "Engineering leader with 10+ years building and running production software. Replace this with your own summary.",
+  "competencies": [
+    [
+      "Leadership",
+      "Engineering Management · Hiring & Team Building · Delivery"
+    ],
+    [
+      "Engineering",
+      "Python · TypeScript · React · PostgreSQL"
+    ],
+    [
+      "Cloud",
+      "AWS · GCP · Kubernetes · Terraform"
+    ],
+    [
+      "AI",
+      "LLM Integration · Evaluation"
+    ],
+    [
+      "Security",
+      "SOC 2 · IAM"
+    ],
+    [
+      "Product",
+      "Roadmaps · Stakeholder Management"
+    ]
+  ],
+  "experience": [
+    {
+      "title": "Head of Engineering",
+      "company": "Example Commerce Ltd",
+      "location": "Remote · Full-time",
+      "dates": "Jan 2023 – Present",
+      "bullets": [
+        "Lead a team of 8 engineers across backend, frontend and infrastructure, reporting to the CEO.",
+        "Replace these bullets with your own achievements: one fact and one number each."
+      ]
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Example Fintech",
+      "location": "Lagos, Nigeria",
+      "dates": "Mar 2019 – Dec 2022",
+      "bullets": [
+        "Built the payments API (Python, PostgreSQL) used by 50,000 customers.",
+        "Cut cloud spend by 20% by right-sizing services."
+      ]
+    }
+  ],
+  "earlier_career": "Software Developer, Example Agency (2015–2019).",
+  "education": [
+    "BSc Computer Science, Example University (2015)"
+  ],
+  "certifications": "AWS Certified Solutions Architect – Associate",
+  "headline_variants": {
+    "exec": "Edit me: headline for exec",
+    "manager": "Edit me: headline for manager",
+    "ai_ic": "Edit me: headline for ai_ic",
+    "swe_ic": "Edit me: headline for swe_ic",
+    "tpm": "Edit me: headline for tpm",
+    "security_ic": "Edit me: headline for security_ic",
+    "data_ic": "Edit me: headline for data_ic",
+    "platform_ic": "Edit me: headline for platform_ic",
+    "arch_ic": "Edit me: headline for arch_ic"
+  },
+  "summary_variants": {
+    "ic": "Edit me: summary for ic",
+    "tpm": "Edit me: summary for tpm",
+    "security_ic": "Edit me: summary for security_ic",
+    "data_ic": "Edit me: summary for data_ic",
+    "platform_ic": "Edit me: summary for platform_ic",
+    "arch_ic": "Edit me: summary for arch_ic"
+  }
+}
