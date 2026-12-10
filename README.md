@@ -94,3 +94,7 @@ These live in the skill file. Keep them, because they protect you.
 ## Privacy
 
 Your copy of this repo will contain personal data. Keep it private. Don't commit `.env` files, cookies, browser profiles or passwords. The `.gitignore` already excludes the common ones.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
