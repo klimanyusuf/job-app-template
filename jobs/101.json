@@ -1,0 +1,13 @@
+{
+  "title": "Contract Senior Software Engineer, Firefox",
+  "company": "mozilla",
+  "location": "",
+  "url": "https://www.arbeitnow.com/jobs/companies/mozilla/contract-senior-software-engineer-firefox-247864",
+  "description": "The role You will help the Firefox DOM Core team improve the health of the Session History area. You will write tests to improve the coverage; you will fix tests and/or problems to improve the Gecko correctness. Responsibilities Write Web-Platform tests to improve the coverage, and Gecko mochitests as needed&nbsp; Fix the problems and pass the tests to improve the Gecko correctness Work through code review with the relevant Gecko module owners and iterate to landing Definition of done Improved Session History test coverage and code correctness in Gecko, measured by passed test cases, allowing the team’s senior engineers to focus on security, performance and strategic projects. Required qualifications Substantial experience in a browser-engine codebase or in automating for a browser-engine, ideally Firefox/Gecko. Solid Javascript and applying that language skill to write automated tests. Proficiency in and experience developing software in C++. Strong debugging skills in a mature larget codebase. Comfort working in the open: public bugs, code review, and upstream landing. Preferred Prior contributions to Gecko or another major browser engine. Familiarity with web standards and Web Platform Tests. Find more English Speaking Jobs in Germany on Arbeitnow Firefox",
+  "source": "arbeitnow",
+  "posted": "2026-12-12",
+  "fit_score": 58,
+  "fit_reason": "track=remote; title=senior software engineer; family=ic; posted=0d ago",
+  "age_days": 0,
+  "id": 101
+}
