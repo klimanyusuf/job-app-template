@@ -1,0 +1,16 @@
+{
+  "title": "Chief Technology Officer (CTO)",
+  "company": "Birdfeed AI",
+  "location": "Worldwide",
+  "url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-technology-officer-cto?utm_source=api",
+  "description": "About Birdfeed Birdfeed is a Shopify app that shows store owners whether ChatGPT names their shop when shoppers ask it what to buy. It asks ChatGPT the questions shoppers might ask, then shows how often the store comes up, who gets named instead and what the answers get wrong. It then suggests clearer product wording, written from facts already on the store. The owner approves every change and can undo it, and Birdfeed keeps checking to see what changed. We're pre-launch: the product is built and we're preparing to submit it to the Shopify App Store. The role You'll work directly with the CEO and own everything technical at Birdfeed: what we build, how we build it and how fast it ships. Early on, that means building much of the product yourself. As we grow, it means setting the technical direction and building the team. You'll make real decisions from day one. What you'll do Build and ship the Birdfeed product, end to end Get the product live, and keep it reliable, secure and fast as usage grows Choose the tools, stack and architecture, and keep them simple Turn ideas from the CEO, users and testers into working features quickly Get the most out of AI coding tools, and help the team do the same Hire and lead engineers when the time comes Our stack today: TypeScript, React and React Router on Node, the Shopify Admin GraphQL API, Prisma, a Python worker and OpenAI models. You don't need to know all of it. What you'll get Daily, direct work with the CEO Ownership of the whole technical side of the company from the start Scope that grows as fast as you can handle it A fully remote, full-time role at $120,000 USD a year Who we're looking for You build things and you finish them. Coding skills, vibe-coding skills (building with AI coding tools) or both are enough, as long as you have the right attitude: curious, hands-on, quick to learn and happy to own problems nobody has handed you. There's no minimum years of experience. We care more about what you've built and how you think than about your CV. How to apply Apply through this page, or email your CV to . If you can, include a link to something you've built. Originally posted on Himalayas",
+  "source": "himalayas",
+  "posted": "2026-12-26",
+  "salary_max": 120000,
+  "salary_currency": "USD",
+  "salary_period": "annual",
+  "fit_score": 89,
+  "fit_reason": "track=remote; title=chief technology officer; posted=1d ago",
+  "age_days": 1,
+  "id": 167
+}
